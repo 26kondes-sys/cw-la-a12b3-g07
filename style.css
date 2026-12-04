@@ -1,0 +1,457 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #e9dfce;
+    color: #453b30;
+}
+
+.page {
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    padding: 55px 7%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.home {
+    background: #e9dfce;
+    text-align: center;
+}
+
+.home-card {
+    width: 100%;
+    max-width: 1050px;
+}
+
+.home h1 {
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.15;
+    font-weight: bold;
+}
+
+.home p {
+    font-size: 18px;
+    margin: 20px 0 25px;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin: 30px 0;
+}
+
+.menu a {
+    background: #f8f1e4;
+    border: 1px solid #a79578;
+    padding: 11px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    color: #453b30;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background: #79674e;
+    color: white;
+}
+
+.home-photos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    margin: 45px auto;
+}
+
+.home-photos img {
+    width: 28%;
+    height: 230px;
+    object-fit: cover;
+    padding: 10px;
+    background: white;
+    box-shadow: 0 7px 18px #0002;
+}
+
+.home-photos img:nth-child(1) {
+    transform: rotate(-8deg);
+}
+
+.home-photos img:nth-child(2) {
+    transform: rotate(5deg);
+}
+
+.home-photos img:nth-child(3) {
+    transform: rotate(-5deg);
+}
+
+.explore {
+    display: inline-block;
+    background: #66533d;
+    color: white;
+    padding: 14px 30px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.explore:hover {
+    background: #927b5d;
+    color: white;
+}
+
+.journey {
+    background:
+        linear-gradient(#0003, #0004),
+        url("https://media.assettype.com/outlooktraveller/2024-08-21/7r4e88xy/shutterstock_2360950101.jpg?w=960&auto=format%2Ccompress&fit=max&format=webp&dpr=1.0") center/cover;
+    color: white;
+    text-align: center;
+}
+
+.journey-text h4 {
+    letter-spacing: 9px;
+    font-size: 23px;
+    margin-bottom: 130px;
+}
+
+.journey-text h1 {
+    font-size: clamp(40px, 6vw, 78px);
+    font-style: italic;
+    text-shadow: 2px 3px 8px #0008;
+}
+
+.journey-text p {
+    letter-spacing: 5px;
+    font-size: 17px;
+    margin-top: 30px;
+}
+
+.welcome {
+    background:
+        url("https://miro.medium.com/v2/resize:fit:1200/1*uxOIzqobrVcK-itYBolNqg.jpeg") center/cover;
+}
+
+.welcome-text {
+    background: #f7f0e2e8;
+    padding: 60px;
+    text-align: center;
+    max-width: 750px;
+}
+
+.welcome-text h4 {
+    letter-spacing: 9px;
+    margin-bottom: 40px;
+}
+
+.welcome-text h1 {
+    font-size: clamp(42px, 6vw, 75px);
+    font-weight: bold;
+}
+
+.welcome-text p {
+    font-size: 20px;
+    margin-top: 25px;
+    line-height: 1.7;
+}
+
+.adventures {
+    background: #e9dfce;
+    text-align: center;
+}
+
+.adventure-heading h1 {
+    font-size: clamp(55px, 8vw, 100px);
+    line-height: 1.1;
+    font-weight: bold;
+}
+
+.adventure-gallery {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin-top: 35px;
+    width: 100%;
+}
+
+.adventure-gallery img {
+    width: 45%;
+    height: 330px;
+    object-fit: cover;
+    border: 9px solid #f9f3e8;
+    box-shadow: 0 5px 15px #0002;
+}
+
+.zermatt {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 60% 40%;
+    align-items: center;
+    padding: 40px;
+    background:
+    url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFZulnFaod1FwEH2mhNgB41bw81CfPrZapQjnDtoBsuPXbsYCcvNp6ySA&s=10");
+    background-size: cover;
+    background-position: center;
+}
+
+.zermatt-text {
+    align-self: start;
+    padding: 30px;
+    text-align: left;
+}
+
+.zermatt-photos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.zermatt-photos img {
+    width: 75%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 35px;
+    border: 6px solid white;
+}
+
+.food {
+    background: #e9dfce;
+    text-align: center;
+}
+
+.food h1 {
+    font-size: clamp(50px, 7vw, 80px);
+}
+
+.food p {
+    font-size: 20px;
+    margin: 20px 0 35px;
+    line-height: 1.6;
+}
+
+.food-gallery {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
+}
+
+.food-gallery img {
+    width: 230px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 8px solid #f9f3e8;
+    box-shadow: 0 5px 15px #0002;
+}
+
+.traditions {
+    background: #e9dfce;
+    text-align: center;
+}
+
+.traditions h1 {
+    font-size: clamp(38px, 5vw, 65px);
+}
+
+.traditions p {
+    margin: 20px 0 30px;
+    font-size: 19px;
+}
+
+.tradition-gallery {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
+
+.tradition-gallery img {
+    width: 45%;
+    height: 350px;
+    object-fit: cover;
+    border: 9px solid #f9f3e8;
+}
+
+.memories {
+    background: #e9dfce;
+    text-align: center;
+}
+
+.memories > h1 {
+    font-size: clamp(38px, 5vw, 65px);
+}
+
+.memories > p {
+    font-size: 17px;
+    margin: 20px 0 35px;
+}
+
+.memory-gallery {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+    align-items: stretch;
+}
+
+.memory-gallery {
+    background: white;
+    border-radius: 12px;
+    padding: 10px;
+    text-align: left;
+}
+
+.memory-gallery a {
+    color: #453b30;
+    text-decoration: none;
+}
+
+
+.memory-gallery img {
+    width: 100%;
+    height: 155px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 5px solid #f9f3e8;
+}
+
+.memory-gallery h5 {
+    font-size: 17px;
+    margin-top: 12px;
+}
+
+.memory-gallery p {
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.memories h3 {
+    margin: 15px 0;
+    font-size: 24px;
+}
+
+.arrow {
+    position: absolute;
+    bottom: 5px;
+    right: 15px;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #66533d;
+    color: white;
+    font-size: 30px;
+    border-radius: 50%;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.arrow:hover {
+    background: #a58b68;
+    color: white;
+}
+
+@media (max-width: 768px) {
+
+    .page {
+        padding: 40px 5%;
+    }
+
+    .home-photos {
+        gap: 10px;
+    }
+
+    .home-photos img {
+        height: 140px;
+        padding: 5px;
+    }
+
+    .menu {
+        gap: 8px;
+    }
+
+    .menu a {
+        padding: 9px 12px;
+        font-size: 13px;
+    }
+
+    .journey-text h4 {
+        margin-bottom: 80px;
+    }
+
+    .welcome-text {
+        padding: 30px 20px;
+    }
+
+    .adventure-gallery img {
+        height: 200px;
+    }
+
+    .zermatt-photo {
+        height: 230px;
+    }
+
+    .food-gallery {
+        gap: 10px;
+    }
+
+    .food-gallery img {
+        width: 30%;
+        height: 120px;
+        border-width: 4px;
+    }
+
+    .tradition-gallery img {
+        height: 200px;
+    }
+
+    .memory-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .memory-gallery img {
+        height: 140px;
+    }
+}
+
+@media (max-width: 420px) {
+
+    .home-photos img {
+        height: 105px;
+    }
+
+    .adventure-gallery {
+        flex-direction: column;
+    }
+
+    .adventure-gallery img {
+        width: 100%;
+    }
+
+    .tradition-gallery {
+        flex-direction: column;
+    }
+
+    .tradition-gallery img {
+        width: 100%;
+    }
+
+    .memory-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
