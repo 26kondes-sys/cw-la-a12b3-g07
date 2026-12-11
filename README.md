@@ -39,7 +39,7 @@ Scene 8  Memories
 8. Technologies Used
 - HTML
 - CSS
-- Bootstrap (if used)
+- Bootstrap
 - GitHub Pages
 
 9. Credits
